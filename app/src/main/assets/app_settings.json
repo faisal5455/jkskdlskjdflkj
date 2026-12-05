@@ -1,49 +1,56 @@
 {
-    "appName": "Web2App",
-    "package": "com.web2app",
-    "websiteUrl": "https://appofweb.com",
-    "themeColor": "#ffffff",
-    "splash": {
-        "color": "#ffffff",
-        "image": "",
-        "size": 30,
-        "loader": 0
-    },
-    "showTabbar": true,
-    "tabbarStyle": 0,
-    "tabbars": [
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Home",
-            "url": "https://appofweb.com"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Explore",
-            "url": "https://appofweb.com/#features"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Alerts",
-            "url": "https://appofweb.com/notifications"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Profile",
-            "url": "https://appofweb.com/profile"
-        }
-    ],
-    "tabSettings": {
-        "showTitles": true,
-        "tabActiveColor": "#1976D2",
-        "tabBarColor": "#ffffff",
-        "tabInactiveColor": "#888888"
-    },
-    "permissions": [],
-    "pushNotification": false,
-    "oneSignalAppId": "",
-    "playStore": false,
-    "appStore": false,
-    "pullRefresh": false,
-    "fullScreen": false
+  "id": "555c7646-ea86-4163-9efb-da167a2bd373",
+  "appName": "heedayerh",
+  "appIcon": "data:image/png;base64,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",
+  "package": "com.app.heedayerh",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "websiteUrl": "https://hidaya-pophouse.netlify.app",
+  "themeColor": "#3F3FD6",
+  "splash": {
+    "color": "#FFFFFF",
+    "gradient": false,
+    "image": "data:image/png;base64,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",
+    "size": 48,
+    "loader": 0,
+    "iconSize": 120,
+    "iconCorner": 15,
+    "gap": 28
+  },
+  "showTabbar": false,
+  "tabbarStyle": 0,
+  "tabbars": [],
+  "tabSettings": {
+    "tabActiveColor": "#5B5BD6",
+    "tabInactiveColor": "#9CA3AF",
+    "tabBarColor": "#FFFFFF",
+    "showTitles": true
+  },
+  "permissions": [],
+  "pushNotification": false,
+  "oneSignalAppId": "",
+  "playStore": false,
+  "appStore": false,
+  "pro": false,
+  "showOnboarding": false,
+  "onboarding": [],
+  "onboardingStyle": 1,
+  "onboardingGradient": false,
+  "onboardingTextColor": "#111827",
+  "onboardingGradientColor": "#5B5BD6",
+  "onboardingCardColor": "#FFFFFF",
+  "onboardingImageShape": 0,
+  "pageLoader": {
+    "enabled": true,
+    "style": 1,
+    "card": true,
+    "cardColor": "#FFFFFF",
+    "cardOpacity": 100,
+    "cardRadius": 12,
+    "gap": 12,
+    "loaderWidth": 78,
+    "loaderThickness": 7
+  },
+  "pullRefresh": true,
+  "watermark": false
 }
