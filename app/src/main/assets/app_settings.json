@@ -1,49 +1,56 @@
 {
-    "appName": "Web2App",
-    "package": "com.web2app",
-    "websiteUrl": "https://appofweb.com",
-    "themeColor": "#ffffff",
-    "splash": {
-        "color": "#ffffff",
-        "image": "",
-        "size": 30,
-        "loader": 0
-    },
-    "showTabbar": true,
-    "tabbarStyle": 0,
-    "tabbars": [
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Home",
-            "url": "https://appofweb.com"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Explore",
-            "url": "https://appofweb.com/#features"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Alerts",
-            "url": "https://appofweb.com/notifications"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Profile",
-            "url": "https://appofweb.com/profile"
-        }
-    ],
-    "tabSettings": {
-        "showTitles": true,
-        "tabActiveColor": "#1976D2",
-        "tabBarColor": "#ffffff",
-        "tabInactiveColor": "#888888"
-    },
-    "permissions": [],
-    "pushNotification": false,
-    "oneSignalAppId": "",
-    "playStore": false,
-    "appStore": false,
-    "pullRefresh": false,
-    "fullScreen": false
+  "id": "82eac042-7b7a-49f0-99a6-3880154462ac",
+  "appName": "Minecraft Launcher",
+  "appIcon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6CAIAAAAHjs1qAAAAAXNSR0IArs4c6QAAAANzQklUCAgI2+FP4AAABwNJREFUeJzt3M1uE1cchvFzPP7ADiEOCVH5EKKwKqg72PUeKnEzvYZeCBfQdXdVVxVqpbKoWomKUvLBV2wnticznuPpglDVqSsleOj5x+/zu4DRO/bD5LDw+IePHjhAQy32AOD/Q+4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QUo89YL4iC7EnzFFvJbEnzMFndXoWcy+y8OJJz9q32LrYuHJ7td1tlqGMveWYT3zaz1//fpgNJ7G3zKi3khufrxss3mLuzrkiC5M0+MTHHnKsDKXBL++dMJla+6xiT/hPVs/u3tv5/pxzpsb8m6l5PvHOG9rzT0af7pNxUaTT2Ctm1Js1Z/C5FcoiC5OhrYOf2Qe8xdyLNLz64eCon9fMPLSmoeze7GzdutTeiD1lVj4Kb3867D8fm/qsLnSbn97fNHj8s5i7c274/Cg7tPXfr2arPs1LX3OlmSepr7lpXo5f5qPtLPaWGcWBrb/MfzN6dq81rDyr8AHMfn1Gcwc+BnKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEHKHEKO5Tydl7An4cGa/vnrsAfNdu7uRj4rYK2Z0tprOuXxYFPk09pZj9WbNObd5a63TacfeMqO5YrQr//DRg9gb5rjavBZ7wkmj4fjp0+3RKI09ZMbKSvvOnesrFzuxh5y0m+/EnjCHxX+FPvE37m0mDVsHrTe7g6dPt9N+HnvIjJWV9tad9c2ra7GHzAiT6d7Pu2Uwd6SxmLtzLsuylmvFXjGHT3zsCXOEiZXz1TtZlsWeMJ/R3J29jywdZYPeaDIMsYfMGPRG6SjrrDZjDzkfLOZehvL59m7sFSf1/hi+/fGg/3xcM/OAn4aye7Pz4u7eKAxjbznJ4EnG2czdOdcfHMSeMMMnftAbHWyno21bf3NqiR/0hrWN0mZe1tj676Bx9XoSe8JJBidZRu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QQu4QYvS3qlUpsvDs8ZtJGhZ/YcbRm7w4NPd70OKwfPb49d6zwYLXKUPZaCe37m/WW8v8a0CBp7v3Nl8OY4pPvPPL/ykJ5A68t+SHGeecKyt7KUURbL2l1b2fVM0NluaOapVb5tx94os0/Pnt26JfLv4upDyfpPu2XhDpnEv3893v+s1mY8HrTENZ7/ob99YbnfoSv7JmmXN/5+itxUwrlO7nqavgBtth+d+8x9kdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQsgdQuqxB5wn7cvNZrMRe8WMPJ+k+3nsFecGuZ/W+u2VL7/6YuuztWRq5U9iqE1f/TL45uvve7+PYm85H8j9tDqd9srlC5tX12IPmTF6mXU67Z4j91Mh9zMLk2nsCceShpW/M+cFuZ9NmEyzLIu94ljLtWJPOGfI/bTG43Tn1V7aHsYeMqP3ajgep7FXnBvkfgaD3rC2UZahjD3kmE/8oMep/Qw4/J2Nt/SBmRpzLvCBQQi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Qwi5Q8iy/3gv8Re6jXqy6G0WoeheWa01fWnlLQTOOVdOXa3pu1dWj/qTxe+xvupd4isZZpZ/+OhB7A0fkU/8tbWrF9vtxS81TNPt/Z3Fr1O565evVXWDO4NdO7/E/RiW/enu3MYnq61WBS+oaGX1UbjUHxwsfqkKddcuVXiDO4Pdxa9jGWd3CCF3CFnyw0wZyie//lbh1aq6VFX6g4PB8LCqqxm8wWotee5O4Ctc+husEIcZCCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CCF3CPkLSHupCbyZHOUAAAAASUVORK5CYII=",
+  "package": "com.app.minecraftlauncher",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "websiteUrl": "https://eaglercraft.com/es/play",
+  "themeColor": "#5B5BD6",
+  "splash": {
+    "color": "#FFFFFF",
+    "gradient": false,
+    "image": "data:image/png;base64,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",
+    "size": 48,
+    "loader": 0,
+    "iconSize": 120,
+    "iconCorner": 15,
+    "gap": 28
+  },
+  "showTabbar": false,
+  "tabbarStyle": 0,
+  "tabbars": [],
+  "tabSettings": {
+    "tabActiveColor": "#5B5BD6",
+    "tabInactiveColor": "#9CA3AF",
+    "tabBarColor": "#FFFFFF",
+    "showTitles": true
+  },
+  "permissions": [],
+  "pushNotification": false,
+  "oneSignalAppId": "",
+  "playStore": false,
+  "appStore": false,
+  "pro": false,
+  "showOnboarding": false,
+  "onboarding": [],
+  "onboardingStyle": 1,
+  "onboardingGradient": false,
+  "onboardingTextColor": "#111827",
+  "onboardingGradientColor": "#5B5BD6",
+  "onboardingCardColor": "#FFFFFF",
+  "onboardingImageShape": 0,
+  "pageLoader": {
+    "enabled": false,
+    "style": 0,
+    "card": true,
+    "cardColor": "#FFFFFF",
+    "cardOpacity": 100,
+    "cardRadius": 12,
+    "gap": 12,
+    "loaderWidth": 78,
+    "loaderThickness": 7
+  },
+  "pullRefresh": false,
+  "watermark": false
 }
