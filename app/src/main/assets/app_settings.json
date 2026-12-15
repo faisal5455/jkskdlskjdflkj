@@ -1,49 +1,56 @@
 {
-    "appName": "Web2App",
-    "package": "com.web2app",
-    "websiteUrl": "https://appofweb.com",
-    "themeColor": "#ffffff",
-    "splash": {
-        "color": "#ffffff",
-        "image": "",
-        "size": 30,
-        "loader": 0
-    },
-    "showTabbar": true,
-    "tabbarStyle": 0,
-    "tabbars": [
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Home",
-            "url": "https://appofweb.com"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Explore",
-            "url": "https://appofweb.com/#features"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Alerts",
-            "url": "https://appofweb.com/notifications"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Profile",
-            "url": "https://appofweb.com/profile"
-        }
-    ],
-    "tabSettings": {
-        "showTitles": true,
-        "tabActiveColor": "#1976D2",
-        "tabBarColor": "#ffffff",
-        "tabInactiveColor": "#888888"
-    },
-    "permissions": [],
-    "pushNotification": false,
-    "oneSignalAppId": "",
-    "playStore": false,
-    "appStore": false,
-    "pullRefresh": false,
-    "fullScreen": false
+  "id": "253d55b5-bbf5-40ed-b42c-2073c04b0a23",
+  "appName": "Learnd Ai",
+  "appIcon": "data:image/png;base64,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",
+  "package": "com.app.learndai",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "websiteUrl": "https://www.lrnd.ai/?utm_source=google&utm_medium=paid_search&utm_campaign=uk_students_search&utm_content=general_study_ai&gad_source=1&gad_campaignid=24202431485&gbraid={gbraid}&gclid={gclid}",
+  "themeColor": "#8484C9",
+  "splash": {
+    "color": "#FFFFFF",
+    "gradient": false,
+    "image": "data:image/png;base64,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",
+    "size": 48,
+    "loader": 0,
+    "iconSize": 120,
+    "iconCorner": 15,
+    "gap": 28
+  },
+  "showTabbar": false,
+  "tabbarStyle": 0,
+  "tabbars": [],
+  "tabSettings": {
+    "tabActiveColor": "#5B5BD6",
+    "tabInactiveColor": "#9CA3AF",
+    "tabBarColor": "#FFFFFF",
+    "showTitles": true
+  },
+  "permissions": [],
+  "pushNotification": false,
+  "oneSignalAppId": "",
+  "playStore": false,
+  "appStore": false,
+  "pro": false,
+  "showOnboarding": false,
+  "onboarding": [],
+  "onboardingStyle": 1,
+  "onboardingGradient": false,
+  "onboardingTextColor": "#111827",
+  "onboardingGradientColor": "#5B5BD6",
+  "onboardingCardColor": "#FFFFFF",
+  "onboardingImageShape": 0,
+  "pageLoader": {
+    "enabled": true,
+    "style": 0,
+    "card": true,
+    "cardColor": "#FFFFFF",
+    "cardOpacity": 100,
+    "cardRadius": 12,
+    "gap": 12,
+    "loaderWidth": 78,
+    "loaderThickness": 7
+  },
+  "pullRefresh": true,
+  "watermark": false
 }
