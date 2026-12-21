@@ -1,49 +1,56 @@
 {
-    "appName": "Web2App",
-    "package": "com.web2app",
-    "websiteUrl": "https://appofweb.com",
-    "themeColor": "#ffffff",
-    "splash": {
-        "color": "#ffffff",
-        "image": "",
-        "size": 30,
-        "loader": 0
-    },
-    "showTabbar": true,
-    "tabbarStyle": 0,
-    "tabbars": [
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Home",
-            "url": "https://appofweb.com"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Explore",
-            "url": "https://appofweb.com/#features"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Alerts",
-            "url": "https://appofweb.com/notifications"
-        },
-        {
-            "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAAAXNSR0IArs4c6QAAARRJREFUWEftl0EOAiEMRTs305OpJ9Ojac2QYEV+SwuZxLJhgYxv3q8FNzr42A7ORwnoTejvDF53Y2X2CgytQYa67ES31xwCGRXxnYhOQlcIZARgC66wPojo7MnZA8jGOFJpTvIwJNvk2TxGARmKzVkGmzRDjgCOwJUXMdelFbD+pVrs1Z81QVoAI+DMJrWAkXAmSA3gDDg1JALs9bjRGpT7ujXZA1wBBxt6C1DbgKMM1pBfDV0CenpcFPBHQ0c1yF86M2p4VicgyH2JwXJbabGg284ywF93PlS/Ccix9iykQU0fTIPoiPLUkWfvmyviJMmIUcTof29pNa3nePaqI0YvMHVdU4NTAdDDExAZQutpEBlC60+/dk8piBaB1QAAAABJRU5ErkJggg==",
-            "title": "Profile",
-            "url": "https://appofweb.com/profile"
-        }
-    ],
-    "tabSettings": {
-        "showTitles": true,
-        "tabActiveColor": "#1976D2",
-        "tabBarColor": "#ffffff",
-        "tabInactiveColor": "#888888"
-    },
-    "permissions": [],
-    "pushNotification": false,
-    "oneSignalAppId": "",
-    "playStore": false,
-    "appStore": false,
-    "pullRefresh": false,
-    "fullScreen": false
+  "id": "b0856e22-0229-40c8-8a4d-c570d5a62620",
+  "appName": "FutForge",
+  "appIcon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAUVSURBVHic7d07dttWAEXRR6/MwmWSkbjQNFRpUK48DRcaSZLS42AqelEUAOIPvHf3Lm19WNyDD0VKl3Kwn9e369GPgeO8XL5fjvz+u39zg2fI3kHs8s2Mnjn2iGHTb2D4rGHLEDb5wlOH//r1fYuHwcn9+PVt0sdvEcKqX3DM8I2dIWOiWDOEVb6Q4bO2vUJY/AWGxm/0rGEohqURLPrkvvEbPlvoC2FJBLM+0VGfo6x9Npj8CY76nMFaZ4NJH2z8nMkaEYz+QOPnjJZGMOqDjJ8zWxLBl7nf1Pg5iyVbfFpI19Hf+DmjrjPBs7PA4H8aP7WZGkHvfxg/tZoSweh7AOOnFlO22hmA1/HTmr5NjzoDOPpTm7Gb/XRd9FiK8VOzx/uBx3uB2T8HgBZ8qMHRnxYNnQWcAYj2OwDP/JDifuu9ZwCXP7RiaMsugYh2KcXNLxm6boadAYgmAKIJgGhfPP1Jqp/Xt+unM4AbYFrVtW2XQEQTANEEQDQBEE0ARBMA0QRANAEQ7Y+jH8Ae/vnv36MfQpX+/vOvox/C5poOwPB5pskADJ+xmrsHMH6maCoA42eqZgIwfuZoJgCYo4kAHP2Zq4kAYK7qA3D0Z4nqA4AlBEA0ARBNAEQTANEEQDQBEE0ARBMA0Zp8Q8xcCW8B5CNnAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKL5zXB3avx7Y36b3TLOAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARPOOMD748evbp397/fp+wCPZhwDupL+9sGv8t39vNQKXQJQfv771jv/+Y1okgHBTht1iBAIINmfQrUUggFCtDXkuAQRaOv6W4hFAmJbGuwYBBDH+zwQQwvi7CSCA8fcTQOOMf5gAGmb8zwmgUcY/jgAaZPzjCaAxxj+NABpi/NMJoBHGP48AGmD88wmgcsa/jAAqZvzLCaBSxr8OAVTI+NcjgMqsOf5Wf9PDFAKoiPGvTwCVMP5tCKACxr8dAZyc8W9LACdm/NsTwEkZ/z4EcELGvx8BnIzx70sAJ7PWaI1/HAGc0NLxGv94AjipuSM2/mkEcGJTx2z801X/J5Ja/7NGr1/fR90YO2PM4wxQgWcjTR/xEgKoRN/IjX8ZAVTkcezGv5wAKnMbvfGvQwAVMv71CIBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCifQrA756nVV3b/vJy+X454LHA4V4u3y8ugYgmAKIJgGi/r/9/Xt+u9//hXUe05PEG+Hbv6wxAtN4APB1KK4a2/DsAT4eS4n7rLoGI9umo72aYlvTd/N44AxCt87rfWYAWPDv6lzLyDOAZIWozdrOdAXhGiNb0bXr0PYCzALWYstXBI/3jvUAp7gc4t67xD13RPL3UEQG1mDr+UkYEUIoIOL854y9lwc8B3BNwFku2OPrZnq6zQCnOBByrb/xjn8mc9HSnCDiTpeMvZWIApYiAc1hj/KXMCKCU/ghKEQLbGrren/MD3EU/8XU2YE9rHfXvLX7Jg7MBW1v7qH9vldf8DEVwIwamGPPU5hqvWVv1RW9CYKm9hn+zyas+x4RwTxSZpv4Aa4tXKW/6suepIUCXLV+ev8vr/oXAHHu8L2X3N76IgSF7vxnr8Hd+CSLb0e8+/B9fALUJ7swSNQAAAABJRU5ErkJggg==",
+  "package": "com.app.futforge",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "websiteUrl": "https://futforge-player-pro.base44.app/",
+  "themeColor": "#64D65B",
+  "splash": {
+    "color": "#FFFFFF",
+    "gradient": false,
+    "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAUVSURBVHic7d07dttWAEXRR6/MwmWSkbjQNFRpUK48DRcaSZLS42AqelEUAOIPvHf3Lm19WNyDD0VKl3Kwn9e369GPgeO8XL5fjvz+u39zg2fI3kHs8s2Mnjn2iGHTb2D4rGHLEDb5wlOH//r1fYuHwcn9+PVt0sdvEcKqX3DM8I2dIWOiWDOEVb6Q4bO2vUJY/AWGxm/0rGEohqURLPrkvvEbPlvoC2FJBLM+0VGfo6x9Npj8CY76nMFaZ4NJH2z8nMkaEYz+QOPnjJZGMOqDjJ8zWxLBl7nf1Pg5iyVbfFpI19Hf+DmjrjPBs7PA4H8aP7WZGkHvfxg/tZoSweh7AOOnFlO22hmA1/HTmr5NjzoDOPpTm7Gb/XRd9FiK8VOzx/uBx3uB2T8HgBZ8qMHRnxYNnQWcAYj2OwDP/JDifuu9ZwCXP7RiaMsugYh2KcXNLxm6boadAYgmAKIJgGhfPP1Jqp/Xt+unM4AbYFrVtW2XQEQTANEEQDQBEE0ARBMA0QRANAEQ7Y+jH8Ae/vnv36MfQpX+/vOvox/C5poOwPB5pskADJ+xmrsHMH6maCoA42eqZgIwfuZoJgCYo4kAHP2Zq4kAYK7qA3D0Z4nqA4AlBEA0ARBNAEQTANEEQDQBEE0ARBMA0Zp8Q8xcCW8B5CNnAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKL5zXB3avx7Y36b3TLOAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARPOOMD748evbp397/fp+wCPZhwDupL+9sGv8t39vNQKXQJQfv771jv/+Y1okgHBTht1iBAIINmfQrUUggFCtDXkuAQRaOv6W4hFAmJbGuwYBBDH+zwQQwvi7CSCA8fcTQOOMf5gAGmb8zwmgUcY/jgAaZPzjCaAxxj+NABpi/NMJoBHGP48AGmD88wmgcsa/jAAqZvzLCaBSxr8OAVTI+NcjgMqsOf5Wf9PDFAKoiPGvTwCVMP5tCKACxr8dAZyc8W9LACdm/NsTwEkZ/z4EcELGvx8BnIzx70sAJ7PWaI1/HAGc0NLxGv94AjipuSM2/mkEcGJTx2z801X/J5Ja/7NGr1/fR90YO2PM4wxQgWcjTR/xEgKoRN/IjX8ZAVTkcezGv5wAKnMbvfGvQwAVMv71CIBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCifQrA756nVV3b/vJy+X454LHA4V4u3y8ugYgmAKIJgGi/r/9/Xt+u9//hXUe05PEG+Hbv6wxAtN4APB1KK4a2/DsAT4eS4n7rLoGI9umo72aYlvTd/N44AxCt87rfWYAWPDv6lzLyDOAZIWozdrOdAXhGiNb0bXr0PYCzALWYstXBI/3jvUAp7gc4t67xD13RPL3UEQG1mDr+UkYEUIoIOL854y9lwc8B3BNwFku2OPrZnq6zQCnOBByrb/xjn8mc9HSnCDiTpeMvZWIApYiAc1hj/KXMCKCU/ghKEQLbGrren/MD3EU/8XU2YE9rHfXvLX7Jg7MBW1v7qH9vldf8DEVwIwamGPPU5hqvWVv1RW9CYKm9hn+zyas+x4RwTxSZpv4Aa4tXKW/6suepIUCXLV+ev8vr/oXAHHu8L2X3N76IgSF7vxnr8Hd+CSLb0e8+/B9fALUJ7swSNQAAAABJRU5ErkJggg==",
+    "size": 48,
+    "loader": 0,
+    "iconSize": 120,
+    "iconCorner": 15,
+    "gap": 28
+  },
+  "showTabbar": false,
+  "tabbarStyle": 0,
+  "tabbars": [],
+  "tabSettings": {
+    "tabActiveColor": "#5B5BD6",
+    "tabInactiveColor": "#9CA3AF",
+    "tabBarColor": "#FFFFFF",
+    "showTitles": true
+  },
+  "permissions": [],
+  "pushNotification": false,
+  "oneSignalAppId": "",
+  "playStore": false,
+  "appStore": false,
+  "pro": false,
+  "showOnboarding": false,
+  "onboarding": [],
+  "onboardingStyle": 1,
+  "onboardingGradient": false,
+  "onboardingTextColor": "#111827",
+  "onboardingGradientColor": "#5B5BD6",
+  "onboardingCardColor": "#FFFFFF",
+  "onboardingImageShape": 0,
+  "pageLoader": {
+    "enabled": false,
+    "style": 0,
+    "card": true,
+    "cardColor": "#FFFFFF",
+    "cardOpacity": 100,
+    "cardRadius": 12,
+    "gap": 12,
+    "loaderWidth": 78,
+    "loaderThickness": 7
+  },
+  "pullRefresh": false,
+  "watermark": false
 }
